@@ -1,0 +1,4 @@
+REPO=normal-mirror-test
+ORG=vibha-test-org
+TYPE=normal-git
+PURPOSE=mirror-clone-push-testing

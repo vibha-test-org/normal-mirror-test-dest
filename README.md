@@ -1,9 +1,7 @@
 # normal-mirror-test
 
-Dummy repository for testing `git clone --mirror` and `git push --mirror`.
+Dummy repo for mirror testing under vibha-test-org.
 
-Contents:
-- Small text files on main branch
-- `develop` branch with extra commits
-- Annotated tag `v1.0.0`
-- Lightweight tag `v1.0.0-light`
+Files on main: README.md, MANIFEST.txt, data/, docs/, feature.txt
+Branches: main, develop
+Tags: v1.0.0, v1.0.0-light
